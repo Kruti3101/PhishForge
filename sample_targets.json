@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@acmecorp.com",
+    "department": "Finance",
+    "company": "AcmeCorp",
+    "click_probability": 0.6
+  },
+  {
+    "id": "T002",
+    "name": "Bob Martinez",
+    "email": "bob.martinez@acmecorp.com",
+    "department": "IT",
+    "company": "AcmeCorp",
+    "click_probability": 0.2
+  },
+  {
+    "id": "T003",
+    "name": "Carol Singh",
+    "email": "carol.singh@acmecorp.com",
+    "department": "HR",
+    "company": "AcmeCorp",
+    "click_probability": 0.5
+  },
+  {
+    "id": "T004",
+    "name": "David Kim",
+    "email": "david.kim@acmecorp.com",
+    "department": "Finance",
+    "company": "AcmeCorp",
+    "click_probability": 0.4
+  },
+  {
+    "id": "T005",
+    "name": "Eva Patel",
+    "email": "eva.patel@acmecorp.com",
+    "department": "Legal",
+    "company": "AcmeCorp",
+    "click_probability": 0.35
+  },
+  {
+    "id": "T006",
+    "name": "Frank Nguyen",
+    "email": "frank.nguyen@acmecorp.com",
+    "department": "IT",
+    "company": "AcmeCorp",
+    "click_probability": 0.15
+  },
+  {
+    "id": "T007",
+    "name": "Grace Lee",
+    "email": "grace.lee@acmecorp.com",
+    "department": "Marketing",
+    "company": "AcmeCorp",
+    "click_probability": 0.55
+  },
+  {
+    "id": "T008",
+    "name": "Henry Brown",
+    "email": "henry.brown@acmecorp.com",
+    "department": "Operations",
+    "company": "AcmeCorp",
+    "click_probability": 0.45
+  },
+  {
+    "id": "T009",
+    "name": "Iris Chen",
+    "email": "iris.chen@acmecorp.com",
+    "department": "HR",
+    "company": "AcmeCorp",
+    "click_probability": 0.5
+  },
+  {
+    "id": "T010",
+    "name": "James Wilson",
+    "email": "james.wilson@acmecorp.com",
+    "department": "Marketing",
+    "company": "AcmeCorp",
+    "click_probability": 0.6
+  }
+]
